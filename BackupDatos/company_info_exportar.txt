@@ -35,8 +35,9 @@ CREATE TABLE IF NOT EXISTS `usuarios` (
   `Usuario` varchar(255) COLLATE utf8mb4_bin NOT NULL,
   `Correo` varchar(255) COLLATE utf8mb4_bin NOT NULL,
   `HashMagic` varchar(255) COLLATE utf8mb4_bin NOT NULL,
+  `sexo` varchar(10) COLLATE utf8mb4_bin NOT NULL,
   `secret_2fa` varchar(255) COLLATE utf8mb4_bin NOT NULL,
-  `FechaSistema` datetime NOT NULL,
+  `FechaSistema` datetime DEFAULT CURRENT_TIMESTAMP,
   `id` int NOT NULL AUTO_INCREMENT,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=16 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
